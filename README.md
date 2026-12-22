@@ -95,7 +95,7 @@ brew install --cask hweihwang/nextcloud-deck/deck-desktop
 
 ### Install on Windows
 
-Extract the zip, then run `Deckloud-Setup.exe` from the extracted folder. The installer is not code signed, so Microsoft Defender SmartScreen may warn you the first time. Select **More info**, then **Run anyway**.
+Open the zip, then open `Deckloud-Setup.exe` inside it. No need to extract, and it closes a running copy by itself. The installer is not code signed, so Microsoft Defender SmartScreen may warn you the first time. Select **More info**, then **Run anyway**.
 
 ### Install on Linux
 
