@@ -1,0 +1,59 @@
+name: Windows release check
+run-name: Windows release check ${{ inputs.release_version }} ${{ inputs.app }}
+
+# Installs a finished build on a clean Windows computer, opens it and lets it update itself, before it is released.
+on:
+  workflow_dispatch:
+    inputs:
+      release_version:
+        description: Version to check
+        required: true
+        type: string
+      app:
+        description: App to check
+        required: true
+        type: choice
+        options: [deck, calendar, notes]
+      files:
+        description: Tag of the unpublished draft release that holds the files
+        required: true
+        type: string
+
+permissions:
+  contents: write # reads and writes the unpublished draft only
+
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      APP: ${{ inputs.app }}
+      FILES: ${{ inputs.files }}
+    steps:
+      - name: Get the files
+        shell: bash
+        run: |
+          [ "$(gh release view "$FILES" --json isDraft --jq .isDraft)" = true ]
+          mkdir -p "$RUNNER_TEMP/in" "$RUNNER_TEMP/out"
+          gh release download "$FILES" --pattern "$APP.zip" --pattern check.mjs --dir "$RUNNER_TEMP/in"
+          cd "$RUNNER_TEMP/in" && 7z x -y "$APP.zip" -o"$APP" > /dev/null
+      - name: Start a CalDAV server
+        if: inputs.app == 'calendar'
+        shell: bash
+        run: |
+          pip install --quiet radicale==3.5.4
+          nohup python -m radicale --server-hosts 127.0.0.1:5299 --auth-type none --storage-filesystem-folder "$RUNNER_TEMP/radicale" > "$RUNNER_TEMP/out/radicale.log" 2>&1 &
+          for i in $(seq 30); do curl -sf -o /dev/null http://127.0.0.1:5299/.web/ && break; sleep 1; done
+          curl -sf -u smoke:smoke -X MKCALENDAR http://127.0.0.1:5299/smoke/smoke-calendar/ -H 'content-type: application/xml' \
+            --data '<?xml version="1.0"?><C:mkcalendar xmlns:D="DAV:" xmlns:C="urn:ietf:params:xml:ns:caldav"><D:set><D:prop><D:displayname>Smoke</D:displayname></D:prop></D:set></C:mkcalendar>'
+      - name: Check
+        shell: bash
+        run: node "$RUNNER_TEMP/in/check.mjs" "$APP" "$RUNNER_TEMP/in/$APP" "$RUNNER_TEMP/out"
+      - name: Keep the results in the draft
+        if: always()
+        shell: bash
+        run: |
+          cd "$RUNNER_TEMP/out" && 7z a -bso0 "../results-$APP-$GITHUB_RUN_ID.zip" . > /dev/null
+          gh release upload "$FILES" "../results-$APP-$GITHUB_RUN_ID.zip" --clobber > /dev/null 2>&1
