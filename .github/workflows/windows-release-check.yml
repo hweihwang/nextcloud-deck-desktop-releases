@@ -55,5 +55,5 @@ jobs:
         if: always()
         shell: bash
         run: |
-          cd "$RUNNER_TEMP/out" && 7z a -bso0 "../results-$APP-$GITHUB_RUN_ID.zip" . > /dev/null
+          cd "$RUNNER_TEMP/out" && 7z a -bso0 -bse0 "../results-$APP-$GITHUB_RUN_ID.zip" . > /dev/null || [ $? = 1 ]
           gh release upload "$FILES" "../results-$APP-$GITHUB_RUN_ID.zip" --clobber > /dev/null 2>&1
