@@ -57,7 +57,7 @@
 | **Price** | Free to use. Pro is $39 / 39 € once, or $29 / 29 € a year, or $9 / 9 € a month on the App Store or Google Play. Desktop Pro is $19 once. Details in [Free, Pro and prices](#free-pro-and-prices). |
 | **Source code** | Closed source. The app's source code is not public. This repository holds the desktop downloads, the issue tracker and the community translations. |
 | **Who makes it** | Hoang Pham, an independent developer. Deckloud is not affiliated with or endorsed by Nextcloud GmbH. |
-| **What it needs** | A Nextcloud server with the Deck app enabled, self-hosted or from a provider. Deck 1.6 or later gives full editing. No server? The optional free Deckloud Cloud. |
+| **What it needs** | A Nextcloud server with the Deck app enabled, self-hosted or from a provider. Deck 1.6 or later gives full editing. See providers at nextcloud.com/sign-up. |
 | **Where your boards go** | With your own Nextcloud, straight between your device and your server, with no Deckloud server in between. |
 | **Offline** | Boards you opened once while online keep working offline. Changes wait in a queue and sync when you are back online. |
 | **Languages** | More than 70, including right-to-left layouts. |
@@ -194,7 +194,7 @@ These arrived in iPhone and iPad 1.3.12 and desktop 0.8.21.
 - **A browser for sign-in.** Deckloud uses Nextcloud Login Flow v2: enter your server address, then approve the sign-in in your browser.
 - **Device requirements** are in [Download](#download).
 
-No server? Choose **Use Deckloud Cloud** on the sign-in screen for a free workspace hosted by Deckloud. It needs no email or password and holds 250 MB on up to 3 devices. It is not end-to-end encrypted and does not include Pro.
+No server yet? See nextcloud.com/sign-up for providers. We no longer offer new Deckloud Cloud accounts. Accounts that already exist keep sign-in, sync, linking for up to 3 devices, export, and deletion. Each account holds 250 MB, is not end-to-end encrypted, and does not include Pro.
 
 ## Privacy
 
@@ -211,7 +211,7 @@ With your own Nextcloud, Deckloud connects straight to your server. Deckloud doe
 
 If you connect to a server on a private network over `http://`, that connection is not encrypted in transit. Use HTTPS for encrypted transport.
 
-Deckloud Cloud works differently, because Deckloud hosts that workspace. Connections use TLS and backups are encrypted, but the data is not end-to-end encrypted, and the operator can access it to run the service. Deleting the Cloud account in the app removes its active data. Encrypted backups expire on a fixed schedule.
+Existing Deckloud Cloud accounts are hosted by Deckloud; new accounts are no longer offered. Connections use TLS and backups are encrypted, though data is not end-to-end encrypted and the operator can access it to run the service. Access, export, and deletion keep working. Encrypted backups expire on a fixed schedule.
 
 Read the details in [Security and privacy](https://deckloud.com/security/) and the [privacy policy](https://deckloud.com/privacy/).
 
