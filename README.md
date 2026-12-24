@@ -54,7 +54,7 @@
 | --- | --- |
 | **What it is** | An independent app for [Nextcloud Deck](https://apps.nextcloud.com/apps/deck), the kanban app on a Nextcloud server. It opens the boards you already have. |
 | **Platforms** | [iPhone and iPad](https://apps.apple.com/app/deckloud/id6756962555?pt=128286558&ct=github-readme&mt=8) (one app on the App Store), [Android](https://play.google.com/store/apps/details?id=com.hweihwang.deck&referrer=utm_source%3Dgithub.com%26utm_campaign%3Dgithub-readme) (Google Play), and a desktop app for [Mac](https://github.com/hweihwang/nextcloud-deck-desktop-releases/releases/latest/download/stable-macos-arm64-Deckloud.dmg), [Windows](https://github.com/hweihwang/nextcloud-deck-desktop-releases/releases/latest/download/win-x64-Deckloud-Setup.zip) and [Linux](https://github.com/hweihwang/nextcloud-deck-desktop-releases/releases/latest/download/linux-x64-Deckloud-Setup.tar.gz). |
-| **Price** | Free to use. Pro is $39 / 39 € once, or $29 / 29 € a year, or $9 / 9 € a month on the App Store or Google Play. Desktop Pro is $19 once. Details in [Free, Pro and prices](#free-pro-and-prices). |
+| **Price** | Free to use. Pro is $39 / 39 € once, or $29 / 29 € a year, or $9 / 9 € a month on the App Store or Google Play. Desktop Pro is €19 once, VAT included. Details in [Free, Pro and prices](#free-pro-and-prices). |
 | **Source code** | Closed source. The app's source code is not public. This repository holds the desktop downloads, the issue tracker and the community translations. |
 | **Who makes it** | Hoang Pham, an independent developer. Deckloud is not affiliated with or endorsed by Nextcloud GmbH. |
 | **What it needs** | A Nextcloud server with the Deck app enabled, self-hosted or from a provider. Deck 1.6 or later gives full editing. See providers at nextcloud.com/sign-up. |
@@ -118,7 +118,7 @@ Your boards are never behind a paywall. Boards, cards, comments, attachments, la
 | Free | $0 | Every app | Everything above. A new phone or tablet installation has one account, and each device gets 3 Quick Captures and 1 Focus session a month. The desktop app gets 10 Quick Captures and 3 Focus sessions a month, one active reminder, one repeating card, and two saved accounts. |
 | Pro for iPhone and iPad | $39 / 39 € once, or $29 / 29 € a year, or $9 / 9 € a month | In the app, through the App Store | Pro on iPhone and iPad, and in the desktop app with a one-time code |
 | Pro for Android | $39 / 39 € once, or $29 / 29 € a year, or $9 / 9 € a month | In the app, through Google Play | Pro on Android, and in the desktop app with a one-time code |
-| Desktop Pro | $19 once | In the desktop app | Pro in the desktop app on Mac, Windows, and Linux only |
+| Desktop Pro | €19 once, VAT included | In the desktop app | Pro in the desktop app on Mac, Windows, and Linux only |
 | [Organizations](https://deckloud.com/business/) | €18 per user a year for the first 250 users and €12 per user above 250, for 5 to 1,000 users, excluding VAT | deckloud.com, paid through Polar | Pro for everyone who uses Deckloud on the organization's Nextcloud server, on all six platforms. Nothing is installed on the server. |
 | [Hosting providers](https://deckloud.com/business/providers/) | €50 a month plus €8 per bound Nextcloud server, excluding VAT | deckloud.com | For providers that offer Nextcloud to their own customers |
 
