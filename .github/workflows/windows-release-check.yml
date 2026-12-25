@@ -18,14 +18,19 @@ on:
         description: Tag of the unpublished draft release that holds the files
         required: true
         type: string
+      computer:
+        description: Windows computer to check on
+        type: choice
+        options: [windows-latest, windows-11-arm]
+        default: windows-latest
 
 permissions:
   contents: write # reads and writes the unpublished draft only
 
 jobs:
   check:
-    runs-on: windows-latest
-    timeout-minutes: 40
+    runs-on: ${{ inputs.computer }}
+    timeout-minutes: ${{ inputs.computer == 'windows-11-arm' && 75 || 40 }}
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
