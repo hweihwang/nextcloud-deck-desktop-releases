@@ -75,7 +75,7 @@ Local data: `~/Library/Application Support/Deckloud` (Mac), `%APPDATA%\Deckloud`
 
 ## Pricing
 
-Free for one account, no time limit. Pro adds reminders before due dates, repeating cards, Team view, more accounts, and no monthly limits. Bought inside the app (paid once, VAT included, for up to two computers), Pro for one app is €39, and Pro for all three apps (Deckloud, Calendar and Notes) is €59 through 19 March 2027 and €79 from 20 March 2027. On phones, buy Pro in the store. Organizations: €18/person/year plus VAT (5+ people). See [deckloud.com/pricing](https://deckloud.com/pricing/).
+Free for one account, no time limit. Pro (once, VAT included, up to 2 computers and 5 Android phones or tablets: Pro for one app €39, or Pro for all three apps €59 through 19 March 2027 and €79 from 20 March 2027) adds reminders before due dates, repeating cards, Team view, more accounts, and no monthly limits. Pro bought on a phone works on your computers too. Organizations: €18/person/year plus VAT (5+ people). See [deckloud.com/pricing](https://deckloud.com/pricing/).
 
 ## Data
 
