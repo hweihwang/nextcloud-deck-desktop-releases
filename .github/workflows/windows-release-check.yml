@@ -30,7 +30,7 @@ permissions:
 jobs:
   check:
     runs-on: ${{ inputs.computer }}
-    timeout-minutes: ${{ inputs.computer == 'windows-11-arm' && 75 || 40 }}
+    timeout-minutes: ${{ inputs.release_version == 'from-store' && 100 || inputs.computer == 'windows-11-arm' && 75 || 40 }}
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
