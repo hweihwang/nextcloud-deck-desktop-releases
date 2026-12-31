@@ -75,7 +75,7 @@ Local data: `~/Library/Application Support/Deckloud` (Mac), `%APPDATA%\Deckloud`
 
 ## Pricing
 
-Free for one account, no time limit. Pro (once, VAT included, up to 2 computers and 5 Android phones or tablets: Pro for one app €39, or Pro for all three apps €59 through 19 March 2027 and €79 from 20 March 2027) adds reminders before due dates, repeating cards, Team view, more accounts, and no monthly limits. Pro bought on a phone works on your computers too. Organizations: €18/person/year plus VAT (5+ people). See [deckloud.com/pricing](https://deckloud.com/pricing/).
+Free for one account, no time limit. Pro (once, VAT included: one app €39; all three apps, up to 4 people at home on computers, €59 through 19 March 2027, €79 after) adds reminders before due dates, repeating cards, Team view, more accounts, and no monthly limits on 5 Android devices and every computer with your Nextcloud. If you bought on a phone, link one computer once with the code the desktop app shows, and every computer with your Nextcloud has Pro. Organizations (5+ people): €18/person/year + VAT; new orders €24 from 1 April 2027; buy earlier to keep €18 as long as you renew. See [deckloud.com/pricing](https://deckloud.com/pricing/).
 
 ## Data
 
