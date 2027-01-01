@@ -13,7 +13,7 @@ on:
         description: App to check
         required: true
         type: choice
-        options: [deck, calendar, notes]
+        options: [deck, calendar, notes, qa]
       files:
         description: Tag of the unpublished draft release that holds the files
         required: true
